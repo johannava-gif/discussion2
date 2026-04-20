@@ -33,17 +33,28 @@
 
 // ------------- CODE -------------
 #include <iostream>
+#include <iomanip>
+
 
 using namespace std;
 
-// Function prototypes (if any)
+int main() {
+    
+  double mpg;
+    double pricePerGallon;
 
+    cin >> mpg;
+    cin >> pricePerGallon;
 
-// Main function
-// https://en.cppreference.com/w/cpp/language/main_function.html
-int main(int argc, char* argv[]) {
-  cout << "Hello, World!" << endl;
-  return 0;
+    cout << fixed << setprecision(2);
+
+    cout << (20.0 / mpg) * pricePerGallon << endl;
+  
+    cout << (75.0 / mpg) * pricePerGallon << endl;
+  
+    cout << (500.0 / mpg) * pricePerGallon << endl;
+
+    return 0;
 }
 
 // Function implementations (if any)
